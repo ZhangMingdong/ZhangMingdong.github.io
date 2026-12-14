@@ -10,7 +10,15 @@
   }
 
   var saved = null;
-  try { saved = localStorage.getItem('site-lang'); } catch (e) {}
+  var param = null;
+  try {
+    param = new URLSearchParams(location.search).get('lang');
+  } catch (e) {}
+  if (param === 'zh' || param === 'en') {
+    saved = param;
+  } else {
+    try { saved = localStorage.getItem('site-lang'); } catch (e) {}
+  }
   if (!saved) {
     saved = (navigator.language || '').toLowerCase().indexOf('zh') === 0 ? 'zh' : 'en';
   }

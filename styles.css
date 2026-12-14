@@ -36,6 +36,8 @@ a:hover { color: var(--brand-2); }
 /* language switching */
 html[data-lang="zh"] .en { display: none !important; }
 html[data-lang="en"] .zh { display: none !important; }
+/* blocks shown in Chinese only (e.g. Chinese-language papers) */
+html[data-lang="en"] .zh-only { display: none !important; }
 
 /* nav */
 .nav {
@@ -99,6 +101,13 @@ html[data-lang="en"] .zh { display: none !important; }
 .hero-art { height: 190px; opacity: .9; }
 .hero-art svg { width: 100%; height: 100%; }
 
+.hero-photo { justify-self: center; }
+.hero-photo img {
+  display: block; width: 100%; max-width: 232px;
+  border-radius: 18px; border: 1px solid var(--line);
+  box-shadow: 0 10px 30px rgba(15, 23, 42, .08);
+}
+
 /* sections */
 .sec {
   max-width: var(--maxw); margin: 0 auto;
@@ -129,6 +138,25 @@ html[data-lang="en"] .zh { display: none !important; }
 .pub-venue { font-size: 13.5px; color: var(--ink-2); margin-top: 4px; }
 .pub-venue a { margin-left: 8px; font-size: 12.5px; border-bottom: 1px dotted currentColor; }
 .note { font-size: 13px; color: var(--muted); margin: 16px 0 0; }
+
+.subh {
+  font-size: 14px; letter-spacing: .1em; color: var(--muted);
+  font-family: inherit; font-weight: 600;
+  margin: 30px 0 4px; padding-top: 22px; border-top: 1px solid var(--line);
+}
+
+/* education */
+.edu { list-style: none; margin: 0; padding: 0; }
+.edu li {
+  display: grid; grid-template-columns: 86px 1fr; gap: 14px;
+  padding: 14px 0; border-bottom: 1px dashed var(--line);
+  align-items: baseline;
+}
+.edu li:first-child { padding-top: 0; }
+.edu li:last-child { border-bottom: 0; }
+.edu-year { font-size: 12.5px; letter-spacing: .08em; color: var(--brand); font-weight: 600; }
+.edu-deg { font-family: Georgia, "Songti SC", serif; font-size: 16px; color: var(--ink); font-weight: 600; }
+.edu-school { font-size: 13.5px; color: var(--muted); margin-top: 2px; }
 
 /* projects */
 .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
@@ -165,13 +193,15 @@ a.proj:hover { border-color: var(--brand); box-shadow: 0 6px 22px rgba(15, 118, 
   .hero { grid-template-columns: 1fr; padding-top: 48px; }
   .hero-art { display: none; }
   .hero h1 { font-size: 38px; }
+  .hero-photo { justify-self: start; margin-top: 28px; }
+  .hero-photo img { max-width: 168px; border-radius: 14px; }
   .cards { grid-template-columns: 1fr; }
   .grid { grid-template-columns: 1fr; }
 }
 
 @media (max-width: 560px) {
-  .nav-in { padding: 10px 16px; }
-  .links { gap: 14px; }
+  .nav-in { padding: 10px 16px; flex-wrap: wrap; }
+  .links { gap: 12px; flex-wrap: wrap; justify-content: flex-end; }
   .links a { font-size: 13px; }
   .hero { padding: 34px 16px 0; }
   .hero h1 { font-size: 32px; }
