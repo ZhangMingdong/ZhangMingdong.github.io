@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mingdong Zhang · 可视化与可视分析</title>
+<meta name="description" content="Mingdong Zhang — data visualization, visual analytics, storyline and ensemble visualization.">
+<link rel="stylesheet" href="./styles.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230f766e'/><text x='50' y='68' font-size='54' font-family='Georgia,serif' fill='white' text-anchor='middle'>M</text></svg>">
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-in">
+    <a class="brand" href="#top">Mingdong&nbsp;Zhang</a>
+    <nav class="links">
+      <a href="#research"><span class="zh">研究</span><span class="en">Research</span></a>
+      <a href="#pubs"><span class="zh">论文</span><span class="en">Publications</span></a>
+      <a href="#projects"><span class="zh">项目</span><span class="en">Projects</span></a>
+      <a href="#contact"><span class="zh">联系</span><span class="en">Contact</span></a>
+      <button id="lang-btn" class="lang" type="button">EN</button>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="hero-in">
+      <p class="eyebrow"><span class="zh">数据可视化 · 可视分析</span><span class="en">Data Visualization · Visual Analytics</span></p>
+      <h1>Mingdong&nbsp;Zhang</h1>
+      <p class="lede zh">清华博士，研究方向为数据可视化与可视分析：故事线可视化、集合数据的不确定性表达，以及体育与飞行数据的可视分析系统。</p>
+      <p class="lede en">Ph.D. from Tsinghua University. I work on data visualization and visual analytics — storyline visualization, uncertainty in ensemble data, and visual analytics systems for sports and flight data.</p>
+      <ul class="chips">
+        <li><span class="zh">故事线可视化</span><span class="en">Storyline Vis</span></li>
+        <li><span class="zh">集合与不确定性</span><span class="en">Ensemble &amp; Uncertainty</span></li>
+        <li><span class="zh">叙事可视化</span><span class="en">Narrative Vis</span></li>
+        <li><span class="zh">可视分析系统</span><span class="en">Visual Analytics Systems</span></li>
+      </ul>
+      <div class="cta">
+        <a class="btn primary" href="#pubs"><span class="zh">查看论文</span><span class="en">Publications</span></a>
+        <a class="btn" href="https://github.com/ZhangMingdong" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <svg viewBox="0 0 320 240" preserveAspectRatio="none">
+        <g fill="none" stroke-linecap="round">
+          <path d="M10 60 C 80 20, 150 100, 310 55" stroke="#0f766e" stroke-width="3" opacity=".85"/>
+          <path d="M10 110 C 90 80, 160 150, 310 105" stroke="#0d9488" stroke-width="2.4" opacity=".6"/>
+          <path d="M10 160 C 100 140, 170 200, 310 150" stroke="#14b8a6" stroke-width="2" opacity=".45"/>
+          <path d="M10 200 C 90 175, 180 215, 310 190" stroke="#5eead4" stroke-width="1.6" opacity=".5"/>
+        </g>
+        <g fill="#0f766e">
+          <circle cx="60" cy="47" r="4"/><circle cx="170" cy="76" r="4"/><circle cx="265" cy="62" r="4"/>
+        </g>
+      </svg>
+    </div>
+  </section>
+
+  <section id="research" class="sec">
+    <h2><span class="zh">研究方向</span><span class="en">Research</span></h2>
+    <div class="cards">
+      <article class="card">
+        <h3><span class="zh">故事线可视化</span><span class="en">Storyline Visualization</span></h3>
+        <p class="zh">面向大规模叙事数据的故事线布局与表达，关注场景空间位置、视觉混淆与多视角探索，提出分层故事线框架 Stratiline。</p>
+        <p class="en">Layout and representation of large-scale narrative data, with emphasis on scene locations, visual clutter, and multi-perspective exploration — realized in Stratiline, a stratified storyline framework.</p>
+      </article>
+      <article class="card">
+        <h3><span class="zh">集合数据与不确定性</span><span class="en">Ensemble &amp; Uncertainty</span></h3>
+        <p class="zh">以变量维度为主分析维度，通过空间扩散度量不确定性的空间分布与时间演化，支撑集合模拟的可探索式分析。</p>
+        <p class="en">Variable spatial spreading as a measure of uncertainty, turning ensemble simulation analysis into a flexible explorable process rather than repeated trial and error.</p>
+      </article>
+      <article class="card">
+        <h3><span class="zh">领域可视分析系统</span><span class="en">Domain Visual Analytics</span></h3>
+        <p class="zh">把可视化落到具体领域：击剑技战术分析、飞行参数对齐与评估、儿童故事构建、游泳赛事成绩分析。</p>
+        <p class="en">Bringing visualization into real domains: fencing tactics, flight parameter alignment and scoring, children's storytelling, and swimming competition results.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="pubs" class="sec">
+    <h2><span class="zh">论文</span><span class="en">Publications</span></h2>
+    <ol class="pubs">
+      <li>
+        <div class="pub-title">Stratiline: A Visualization System Based on Stratified Storyline</div>
+        <div class="pub-meta">Mingdong Zhang, Li Chen, Junhai Yong</div>
+        <div class="pub-venue"><em>Computers &amp; Graphics</em>, 127: 104166, 2025
+          <a href="https://doi.org/10.1016/j.cag.2025.104166" target="_blank" rel="noopener">doi</a>
+        </div>
+      </li>
+      <li>
+        <div class="pub-title">Uncertainty-Oriented Ensemble Data Visualization and Exploration Using Variable Spatial Spreading</div>
+        <div class="pub-meta">Mingdong Zhang, Li Chen, Quan Li, Xiaoru Yuan, Junhai Yong</div>
+        <div class="pub-venue"><em>IEEE Transactions on Visualization and Computer Graphics</em>, 27(2): 1808–1818, 2021
+          <a href="https://doi.org/10.1109/TVCG.2020.3030377" target="_blank" rel="noopener">doi</a>
+          <a href="https://arxiv.org/abs/2011.01497" target="_blank" rel="noopener">arXiv</a>
+        </div>
+      </li>
+      <li>
+        <div class="pub-title">Visualization of Technical and Tactical Characteristics in Fencing</div>
+        <div class="pub-meta">Mingdong Zhang, Li Chen, Xiaoru Yuan, Renpei Huang, Shuang Liu, Junhai Yong</div>
+        <div class="pub-venue">arXiv:2011.01446, 2020
+          <a href="https://arxiv.org/abs/2011.01446" target="_blank" rel="noopener">arXiv</a>
+        </div>
+      </li>
+    </ol>
+    <p class="note zh">在研与投稿中的工作：StoryCube 故事构建可视化系统、FlightDataVis 飞行数据可视分析。</p>
+    <p class="note en">Ongoing work: StoryCube (children's storytelling visualization) and FlightDataVis (flight data visual analytics).</p>
+  </section>
+
+  <section id="projects" class="sec">
+    <h2><span class="zh">项目</span><span class="en">Projects</span></h2>
+    <div class="grid">
+      <a class="proj" href="https://zhangmingdong.github.io/Swimlytics/" target="_blank" rel="noopener">
+        <div class="proj-tag">2026</div>
+        <h3>Swimlytics</h3>
+        <p class="zh">第五届全国游泳城市系列赛（成人组）10 站成绩的查询与对比分析站：2562 个项目、9155 条个人成绩、1351 支接力队。</p>
+        <p class="en">Results explorer for 10 stops of the 5th National Swimming City Series (adult): 2,562 events, 9,155 individual results, 1,351 relay teams.</p>
+        <span class="proj-go zh">打开 →</span><span class="proj-go en">Open →</span>
+      </a>
+      <div class="proj">
+        <div class="proj-tag">2025</div>
+        <h3>Stratiline</h3>
+        <p class="zh">分层故事线可视化系统，支持场景、人物、情节的显著性计算与多视图联动探索。</p>
+        <p class="en">Stratified storyline system with significance-aware layout and coordinated multi-view exploration.</p>
+      </div>
+      <div class="proj">
+        <div class="proj-tag">2021</div>
+        <h3>Ensemble Uncertainty</h3>
+        <p class="zh">基于变量空间扩散的集合数据不确定性可视化与交互分析框架。</p>
+        <p class="en">Interactive ensemble analysis framework built on variable spatial spreading.</p>
+      </div>
+      <div class="proj">
+        <div class="proj-tag">2020</div>
+        <h3>FencingVis</h3>
+        <p class="zh">击剑比赛技战术特征的可视分析，从回合视图到战术流图。</p>
+        <p class="en">Visual analysis of fencing tactics, from bout views to tactical flow graphs.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="sec">
+    <h2><span class="zh">联系</span><span class="en">Contact</span></h2>
+    <div class="contact">
+      <p class="zh">欢迎就可视化研究、数据合作或系统复现交流。</p>
+      <p class="en">Happy to talk about visualization research, data collaboration, or reproducing any of these systems.</p>
+      <ul class="contact-list">
+        <li><span class="k">Email</span><a href="mailto:zhangmd14@mails.tsinghua.edu.cn">zhangmd14@mails.tsinghua.edu.cn</a></li>
+        <li><span class="k">GitHub</span><a href="https://github.com/ZhangMingdong" target="_blank" rel="noopener">github.com/ZhangMingdong</a></li>
+        <li><span class="k"><span class="zh">所在</span><span class="en">Based in</span></span>Yantai, China</li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <span>© 2026 Mingdong Zhang</span>
+  <span class="dot">·</span>
+  <a href="https://zhangmingdong.github.io/Swimlytics/" target="_blank" rel="noopener">Swimlytics</a>
+</footer>
+
+<script src="./app.js"></script>
+</body>
+</html>
